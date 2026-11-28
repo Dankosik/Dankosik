@@ -16,7 +16,7 @@ GRAPHQL_URL = "https://api.github.com/graphql"
 START_MARKER = "<!-- releases:start -->"
 END_MARKER = "<!-- releases:end -->"
 DEFAULT_OWNER = "Dankosik"
-DEFAULT_LIMIT = 6
+DEFAULT_LIMIT = 4
 
 QUERY = """
 query($owner: String!) {
@@ -99,7 +99,7 @@ def render_releases(releases: list[dict[str, str]]) -> str:
         name = html.escape(rel["name"])
         tag = html.escape(rel["tag"])
         url = html.escape(rel["url"], quote=True)
-        items.append(f'<a href="{url}"><b>{name}</b></a>&nbsp;<code>{tag}</code>')
+        items.append(f'<a href="{url}">{name}</a>&nbsp;<code>{tag}</code>')
     joined = " · ".join(items)
     return (
         "<p>\n"
