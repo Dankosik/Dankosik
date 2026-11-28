@@ -49,12 +49,6 @@ FEATURED_CARDS: list[dict[str, str]] = [
         "icon": "terminal",
     },
     {
-        "repo": "agentwarden",
-        "description": "Reclaims RAM from idle coding-agent helpers on macOS.",
-        "tag": "macOS · RAM",
-        "icon": "terminal",
-    },
-    {
         "repo": "targetwarden",
         "description": "Safe Cargo target/ disk reclaimer for parallel agents.",
         "tag": "macOS · Disk",
@@ -65,12 +59,6 @@ FEATURED_CARDS: list[dict[str, str]] = [
         "description": "Agentic AI video & commercial production studio.",
         "tag": "AI Video · FFmpeg",
         "icon": "terminal",
-    },
-    {
-        "repo": "brandfile",
-        "description": "Interviews you & writes brand guidelines for agents.",
-        "tag": "Skill · Brand",
-        "icon": "book-open",
     },
     {
         "repo": "go-service-template-rest",
