@@ -49,6 +49,30 @@ FEATURED_CARDS: list[dict[str, str]] = [
         "icon": "terminal",
     },
     {
+        "repo": "agentwarden",
+        "description": "Reclaims RAM from idle coding-agent helpers on macOS.",
+        "tag": "macOS · RAM",
+        "icon": "terminal",
+    },
+    {
+        "repo": "targetwarden",
+        "description": "Safe Cargo target/ disk reclaimer for parallel agents.",
+        "tag": "macOS · Disk",
+        "icon": "terminal",
+    },
+    {
+        "repo": "higgsfield-video-harness",
+        "description": "Agentic AI video & commercial production studio.",
+        "tag": "AI Video · FFmpeg",
+        "icon": "terminal",
+    },
+    {
+        "repo": "brandfile",
+        "description": "Interviews you & writes brand guidelines for agents.",
+        "tag": "Skill · Brand",
+        "icon": "book-open",
+    },
+    {
         "repo": "go-service-template-rest",
         "description": "AI-native Go REST API with OpenAPI, sqlc, Postgres & CI.",
         "tag": "Template",
@@ -102,6 +126,11 @@ ICON_PATHS: dict[str, str] = {
         '<path d="M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12'
         'a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2"/>'
         '<rect x="14" y="2" width="8" height="8" rx="1"/>'
+    ),
+    "book-open": (
+        '<path d="M12 5v16"/>'
+        '<path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5'
+        'a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"/>'
     ),
 }
 
@@ -223,18 +252,18 @@ def render_card_svg(
         pill_x = 422 - pill_w
         pill_cx = pill_x + pill_w / 2
         pill_svg = (
-            f'  <rect x="{pill_x}" y="15" width="{pill_w}" height="21" rx="10.5" '
+            f'  <rect x="{pill_x}" y="12" width="{pill_w}" height="21" rx="10.5" '
             f'fill="{t["pill_bg"]}" stroke="{t["pill_border"]}" stroke-width="1"/>\n'
-            f'  <text x="{pill_cx:.1f}" y="29" text-anchor="middle" fill="{t["pill_text"]}" '
+            f'  <text x="{pill_cx:.1f}" y="26" text-anchor="middle" fill="{t["pill_text"]}" '
             f'font-size="11" font-family="{FONT_MONO}">{rel_escaped}</text>\n'
         )
 
     meta_parts: list[str] = []
     cursor_x = 18
     if language:
-        meta_parts.append(f'  <circle cx="{cursor_x + 4}" cy="84" r="4.5" fill="{lang_color}"/>')
+        meta_parts.append(f'  <circle cx="{cursor_x + 4}" cy="76" r="4.5" fill="{lang_color}"/>')
         meta_parts.append(
-            f'  <text x="{cursor_x + 15}" y="88" fill="{t["muted"]}" font-size="12" '
+            f'  <text x="{cursor_x + 15}" y="80" fill="{t["muted"]}" font-size="12" '
             f'font-family="{FONT_SANS}">{lang_escaped}</text>'
         )
         cursor_x += int(15 + len(language) * 6.8 + 18)
@@ -242,26 +271,26 @@ def render_card_svg(
     if stars > 0:
         star_label = f"★ {stars}"
         meta_parts.append(
-            f'  <text x="{cursor_x}" y="88" fill="{t["muted"]}" font-size="12" '
+            f'  <text x="{cursor_x}" y="80" fill="{t["muted"]}" font-size="12" '
             f'font-family="{FONT_SANS}">{html.escape(star_label)}</text>'
         )
 
     meta_svg = "\n".join(meta_parts) + ("\n" if meta_parts else "")
 
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="438" height="106" viewBox="0 0 438 106" '
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="438" height="96" viewBox="0 0 438 96" '
         f'role="img" aria-label="{title_escaped}: {desc_escaped}">\n'
-        f'  <rect x="0.5" y="0.5" width="437" height="105" rx="10" '
+        f'  <rect x="0.5" y="0.5" width="437" height="95" rx="10" '
         f'fill="{t["bg"]}" stroke="{t["border"]}" stroke-width="1"/>\n'
-        f'  <g transform="translate(16 17) scale(0.72)" fill="none" stroke="{t["accent"]}" '
+        f'  <g transform="translate(16 14) scale(0.72)" fill="none" stroke="{t["accent"]}" '
         f'stroke-width="2" stroke-linecap="round" stroke-linejoin="round">{icon_markup}</g>\n'
-        f'  <text x="40" y="31" fill="{t["title"]}" font-size="16" font-weight="600" '
+        f'  <text x="40" y="28" fill="{t["title"]}" font-size="16" font-weight="600" '
         f'font-family="{FONT_SANS}">{title_escaped}</text>\n'
         f"{pill_svg}"
-        f'  <text x="18" y="58" fill="{t["muted"]}" font-size="13" '
+        f'  <text x="18" y="53" fill="{t["muted"]}" font-size="13" '
         f'font-family="{FONT_SANS}">{desc_escaped}</text>\n'
         f"{meta_svg}"
-        f'  <text x="420" y="88" text-anchor="end" fill="{t["accent"]}" font-size="11.5" '
+        f'  <text x="420" y="80" text-anchor="end" fill="{t["accent"]}" font-size="11.5" '
         f'font-family="{FONT_MONO}">{tag_escaped}</text>\n'
         f"</svg>\n"
     )
