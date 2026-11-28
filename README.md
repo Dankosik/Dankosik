@@ -1,44 +1,21 @@
 ## Hi, I’m Daniil
 
-I build tools for developers working with AI coding agents — **Go & Rust** templates, CLI/MCP tooling, and focused engineering skills.<br />
-[Repositories](https://github.com/Dankosik?tab=repositories) · [Skills Marketplace](https://github.com/Dankosik/agent-skills-marketplace) · [Telegram](https://t.me/KorytoDaniil)
+I build tools for developers working with AI coding agents — **Go & Rust** templates, CLI/MCP tooling, and focused engineering skills.
+[All repositories](https://github.com/Dankosik?tab=repositories) · [Skills Marketplace](https://github.com/Dankosik/agent-skills-marketplace) · [Telegram](https://t.me/KorytoDaniil)
 
-<table>
-  <tr>
-    <td width="54%" valign="top" rowspan="2">
-      <h4><img src="assets/icons/terminal.svg" width="18" height="18" align="absmiddle" alt="" /> &nbsp;Tools for coding agents</h4>
-      <ul>
-        <li><a href="https://github.com/Dankosik/agent-ready"><b>agent-ready</b></a> — CLI tools &amp; rules for agents</li>
-        <li><a href="https://github.com/Dankosik/agent-fast"><b>agent-fast</b></a> — Fast snapshots &amp; batched MCP</li>
-        <li><a href="https://github.com/Dankosik/cargo-modernize"><b>cargo-modernize</b></a> — Rust modernization CLI</li>
-        <li><a href="https://github.com/Dankosik/super-review"><b>super-review</b></a> — Multi-lens PR code review</li>
-        <li><a href="https://github.com/Dankosik/agentwarden"><b>agentwarden</b></a> — Idle agent RAM reclaimer</li>
-        <li><a href="https://github.com/Dankosik/targetwarden"><b>targetwarden</b></a> — Cargo target/ disk cleaner</li>
-        <li><a href="https://github.com/Dankosik/codex-retain"><b>codex-retain</b></a> — Local Codex chat retention</li>
-        <li><a href="https://github.com/Dankosik/higgsfield-video-harness"><b>higgsfield-video-harness</b></a> — AI video studio</li>
-      </ul>
-    </td>
-    <td width="46%" valign="top">
-      <h4><img src="assets/icons/blocks.svg" width="18" height="18" align="absmiddle" alt="" /> &nbsp;Start your next project</h4>
-      <ul>
-        <li><a href="https://github.com/Dankosik/go-service-template-rest"><b>go-service-template-rest</b></a><br /><sub>Go REST · OpenAPI · sqlc · Postgres</sub></li>
-        <li><a href="https://github.com/Dankosik/rust-service-template-rest"><b>rust-service-template-rest</b></a><br /><sub>Tokio · axum · OpenAPI · Postgres</sub></li>
-        <li><a href="https://github.com/Dankosik/rust-cli-template"><b>rust-cli-template</b></a><br /><sub>Config · streaming I/O · releases</sub></li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="46%" valign="top">
-      <h4><img src="assets/icons/book-open.svg" width="18" height="18" align="absmiddle" alt="" /> &nbsp;Engineering &amp; product skills</h4>
-      <ul>
-        <li><b>Backend:</b> <a href="https://github.com/Dankosik/golang-backend-skills">Go</a> · <a href="https://github.com/Dankosik/rust-backend-skills">Rust</a> · <a href="https://github.com/Dankosik/java-backend-skills">Java</a> · <a href="https://github.com/Dankosik/fastify-backend-skills">Fastify</a></li>
-        <li><b>Systems:</b> <a href="https://github.com/Dankosik/agent-skills">agent-skills</a> · <a href="https://github.com/Dankosik/rust-cli-skills">Rust CLI</a></li>
-        <li><b>Product:</b> <a href="https://github.com/Dankosik/brandfile">brandfile</a> · <a href="https://github.com/Dankosik/ad-skills">ad-skills</a> · <a href="https://github.com/Dankosik/yandex-tone-of-voice-skill">Yandex</a></li>
-      </ul>
-      <sub>All language packs &amp; Super Review → <a href="https://github.com/Dankosik/agent-skills-marketplace">skills marketplace</a></sub>
-    </td>
-  </tr>
-</table>
+### Featured projects
+
+<!-- cards:start -->
+<p>
+  <a href="https://github.com/Dankosik/agent-ready"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/agent-ready-dark.svg" /><img src="assets/cards/agent-ready-light.svg" width="49%" alt="agent-ready — CLI tools &amp; routing instructions for AI coding agents." /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Dankosik/agent-fast"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/agent-fast-dark.svg" /><img src="assets/cards/agent-fast-light.svg" width="49%" alt="agent-fast — Fast SessionStart snapshots &amp; batched MCP search/edits." /></picture></a>
+</p>
+<p>
+  <a href="https://github.com/Dankosik/super-review"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/super-review-dark.svg" /><img src="assets/cards/super-review-light.svg" width="49%" alt="super-review — Multi-lens PR review plugin for Go, TS, Rust &amp; Java." /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Dankosik/cargo-modernize"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/cargo-modernize-dark.svg" /><img src="assets/cards/cargo-modernize-light.svg" width="49%" alt="cargo-modernize — Rust 1.64–1.100 modernization catalog, skill &amp; scanner." /></picture></a>
+</p>
+<p>
+  <a href="https://github.com/Dankosik/go-service-template-rest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/go-service-template-rest-dark.svg" /><img src="assets/cards/go-service-template-rest-light.svg" width="49%" alt="go-service-template-rest — AI-native Go REST API with OpenAPI, sqlc, Postgres &amp; CI." /></picture></a>&nbsp;&nbsp;<a href="https://github.com/Dankosik/rust-service-template-rest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/rust-service-template-rest-dark.svg" /><img src="assets/cards/rust-service-template-rest-light.svg" width="49%" alt="rust-service-template-rest — Tokio &amp; axum REST API with OpenAPI, observability &amp; CI." /></picture></a>
+</p>
+<!-- cards:end -->
 
 <!-- releases:start -->
 <p>
@@ -47,7 +24,21 @@ I build tools for developers working with AI coding agents — **Go & Rust** tem
 <!-- releases:end -->
 
 <details>
-<summary><b>All engineering &amp; product skills (9 repositories)</b></summary>
+<summary><b>More tools &amp; templates (5 repositories)</b></summary>
+<br />
+
+| Project | What it does |
+| --- | --- |
+| [agentwarden](https://github.com/Dankosik/agentwarden) | Reclaims memory from idle and orphaned coding-agent helpers on macOS. |
+| [targetwarden](https://github.com/Dankosik/targetwarden) | Automatic safe Cargo `target/` disk reclaimer for macOS workstations running parallel agents. |
+| [codex-retain](https://github.com/Dankosik/codex-retain) | Retention and previewed cleanup for local archived OpenAI Codex chats on macOS. |
+| [higgsfield-video-harness](https://github.com/Dankosik/higgsfield-video-harness) | Agentic AI video and commercial production studio built around Higgsfield CLI and FFmpeg. |
+| [rust-cli-template](https://github.com/Dankosik/rust-cli-template) | Rust CLI starting point with typed configuration, streaming I/O, and native binary releases. |
+
+</details>
+
+<details>
+<summary><b>Engineering &amp; product skills (9 repositories)</b></summary>
 <br />
 
 | Skill pack | Focus |
@@ -61,5 +52,7 @@ I build tools for developers working with AI coding agents — **Go & Rust** tem
 | [brandfile](https://github.com/Dankosik/brandfile) | Interviews you and writes brand guidelines your coding agents follow. |
 | [ad-skills](https://github.com/Dankosik/ad-skills) | Short-form video ad concepts, mute-tested scripts, and storyboards. |
 | [yandex-tone-of-voice-skill](https://github.com/Dankosik/yandex-tone-of-voice-skill) | Writing and reviewing Russian product copy using Yandex’s published tone-of-voice guidelines. |
+
+Browse language packs and Super Review in the [skills marketplace](https://github.com/Dankosik/agent-skills-marketplace).
 
 </details>
