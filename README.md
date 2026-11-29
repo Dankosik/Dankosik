@@ -22,7 +22,7 @@ I build tools for developers working with AI coding agents — **Go & Rust** tem
 
 <!-- releases:start -->
 <p>
-  <img src="assets/icons/folder-git-2.svg" width="16" height="16" align="absmiddle" alt="" /> <b>Latest releases:</b> <a href="https://github.com/Dankosik/agent-fast/releases/tag/v0.5.0">agent-fast</a>&nbsp;<code>v0.5.0</code> · <a href="https://github.com/Dankosik/cargo-modernize/releases/tag/v0.2.1">cargo-modernize</a>&nbsp;<code>v0.2.1</code> · <a href="https://github.com/Dankosik/targetwarden/releases/tag/v0.1.2">targetwarden</a>&nbsp;<code>v0.1.2</code> · <a href="https://github.com/Dankosik/codex-retain/releases/tag/0.2.0">codex-retain</a>&nbsp;<code>0.2.0</code>
+  <img src="assets/icons/folder-git-2.svg" width="16" height="16" align="absmiddle" alt="" /> <b>Latest releases:</b> <a href="https://github.com/Dankosik/targetwarden/releases/tag/v0.1.3">targetwarden</a>&nbsp;<code>v0.1.3</code> · <a href="https://github.com/Dankosik/agent-fast/releases/tag/v0.5.0">agent-fast</a>&nbsp;<code>v0.5.0</code> · <a href="https://github.com/Dankosik/cargo-modernize/releases/tag/v0.2.1">cargo-modernize</a>&nbsp;<code>v0.2.1</code> · <a href="https://github.com/Dankosik/codex-retain/releases/tag/0.2.0">codex-retain</a>&nbsp;<code>0.2.0</code>
 </p>
 <!-- releases:end -->
 
