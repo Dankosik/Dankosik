@@ -22,7 +22,7 @@ I build tools for developers working with AI coding agents — **Go & Rust** tem
 
 <!-- releases:start -->
 <p>
-  <img src="assets/icons/folder-git-2.svg" width="16" height="16" align="absmiddle" alt="" /> <b>Latest releases:</b> <a href="https://github.com/Dankosik/go-backend-template/releases/tag/v1.4.0">go-backend-template</a>&nbsp;<code>v1.4.0</code> · <a href="https://github.com/Dankosik/cargo-modernize/releases/tag/v0.3.7">cargo-modernize</a>&nbsp;<code>v0.3.7</code> · <a href="https://github.com/Dankosik/super-review/releases/tag/v3.43.4">super-review</a>&nbsp;<code>v3.43.4</code> · <a href="https://github.com/Dankosik/production-go/releases/tag/v0.1.0">production-go</a>&nbsp;<code>v0.1.0</code>
+  <img src="assets/icons/folder-git-2.svg" width="16" height="16" align="absmiddle" alt="" /> <b>Latest releases:</b> <a href="https://github.com/Dankosik/agent-ready/releases/tag/v1.5.4">agent-ready</a>&nbsp;<code>v1.5.4</code> · <a href="https://github.com/Dankosik/go-backend-template/releases/tag/v1.4.0">go-backend-template</a>&nbsp;<code>v1.4.0</code> · <a href="https://github.com/Dankosik/cargo-modernize/releases/tag/v0.3.7">cargo-modernize</a>&nbsp;<code>v0.3.7</code> · <a href="https://github.com/Dankosik/super-review/releases/tag/v3.43.4">super-review</a>&nbsp;<code>v3.43.4</code>
 </p>
 <!-- releases:end -->
 
